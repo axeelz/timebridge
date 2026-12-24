@@ -1,5 +1,3 @@
-"use client";
-
 import type { TimeSettings } from "@/types";
 import type { CityData } from "city-timezones";
 import { useMemo } from "react";
