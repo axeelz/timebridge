@@ -1,5 +1,3 @@
-"use client";
-
 import { useState, useEffect, useId, useDeferredValue } from "react";
 import type { FocusEvent as ReactFocusEvent, KeyboardEvent as ReactKeyboardEvent, RefObject } from "react";
 import { Input } from "@/components/ui/input";
